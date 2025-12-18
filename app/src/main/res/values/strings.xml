@@ -1,0 +1,104 @@
+<resources>
+    <string name="app_name">Capstone_project_2025</string>
+
+    <!-- Dashboard -->
+    <string name="add_product">Add New Product</string>
+    <string name="my_products">My Products</string>
+    <string name="orders_received">Orders Received</string>
+    <string name="earnings">Earnings</string>
+    <string name="profile">Profile</string>
+    <string name="settings">Settings</string>
+    <string name="search_products">Search Products</string>
+    <string name="my_cart">My Cart</string>
+    <string name="my_orders">My Orders</string>
+    <string name="live_mandi_price">Live Mandi Prices</string>
+    <string name="nearby_buyers">Nearby Buyers</string>
+    <string name="nearby_farmers">Nearby Farmers</string>
+    <string name="welcome_buyer">Welcome Buyer 👋</string>
+    <string name="find_order_crops">Find and order fresh crops easily</string>
+
+
+
+    <!-- Profile -->
+    <string name="full_name">Full Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="email">Email</string>
+    <string name="address">Address</string>
+    <string name="upi_id">UPI ID</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="save_profile">Save Profile</string>
+
+    <!-- Mandi Price -->
+    <string name="enter_crop_name">Enter crop name (e.g., Tomato)</string>
+    <string name="fetch_prices">Fetch Mandi Prices</string>
+    <string name="loading">Loading...</string>
+    <string name="no_results">No market price found!</string>
+
+    <!-- Login / Signup -->
+    <string name="login">Login</string>
+    <string name="signup">Sign Up</string>
+    <string name="password">Password</string>
+
+    <!-- Buttons -->
+    <string name="save">Save</string>
+    <string name="update_profile">Update Profile</string>
+    <string name="logout">Logout</string>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="proceed_to_pay">Proceed to Pay</string>
+
+    <!-- Add Product -->
+    <string name="product_name">Product Name</string>
+    <string name="category">Category</string>
+    <string name="price">Price</string>
+    <string name="quantity">Quantity(quintal)</string>
+    <string name="upload_image">Upload Image</string>
+    <string name="submit">Submit</string>
+    <string name="crop_catalog">Crop Catalog</string>
+    <string name="wheat">Wheat</string>
+    <string name="paddy">Paddy</string>
+    <string name="pomegranate">Pomegranate</string>
+    <string name="tomato">Tomato</string>
+    <string name="banana">Banana</string>
+    <string name="corn">Corn</string>
+    <string name="cotton">Cotton</string>
+    <string name="grapes">Grapes</string>
+    <string name="groundnut">Groundnut</string>
+    <string name="sugarcane">Sugarcane</string>
+    <string name="onion">Onion</string>
+    <string name="carrot">Carrot</string>
+    <string name="add_product_catalog">Add Product from Catalog</string>
+    <string name="selected_crop">Selected Crop: -</string>
+    <string name="add_other_crops">Add Other Crops</string>
+
+
+    <!-- Cart -->
+    <string name="total_amount">Total Amount</string>
+    <string name="empty_cart">Your cart is empty</string>
+
+    <!-- Search -->
+    <string name="search">Search</string>
+    <string name="no_products_found">No products found</string>
+
+    <!--login -->
+    <string name="farmer">Farmer</string>
+    <string name="buyer">Buyer</string>
+    <string name="upload_farmer_id_proof">Upload Farmer ID Proof</string>
+    <string name="no_file_selected">No file selected</string>
+
+    <!--my products-->
+    <string name="search_crops_hint">Search crops (e.g. Tomato)</string>
+    <string name="no_crops_found">No crops found!</string>
+
+    <!--settings-->
+    <string name="account_settings">Account Settings</string>
+    <string name="apply_language">Apply Language</string>
+    <string name="change_language">Change Language</string>
+    <string name="help_support">Help and Support</string>
+    <string name="about_app">About App</string>
+    <string name="select_language">Select Language</string>
+    <string name="dark_mode">Dark Mode</string>
+
+
+
+
+</resources>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">రైతు కొనుగోలు యాప్</string>
+
+    <string name="add_product">కొత్త ఉత్పత్తి జోడించండి</string>
+    <string name="my_products">నా ఉత్పత్తులు</string>
+    <string name="orders_received">అభ్యర్థనలు వచ్చినవి</string>
+    <string name="earnings">ఆదాయం</string>
+    <string name="profile">ప్రొఫైల్</string>
+    <string name="settings">సెట్టింగ్స్</string>
+    <string name="search_products">ఉత్పత్తులు శోధించండి</string>
+    <string name="my_cart">నా కార్ట్</string>
+    <string name="my_orders">నా ఆర్డర్లు</string>
+    <string name="live_mandi_price">లైవ్ మండీ ధరలు</string>
+    <string name="nearby_buyers">సమీప కొనుగోలు దారులు</string>
+    <string name="nearby_farmers">సమీప రైతులు</string>
+    <string name="welcome_buyer">స్వాగతం కొనుగోలుదారుడా 👋</string>
+    <string name="find_order_crops">తాజా పంటలను సులభంగా కనుగొని ఆర్డర్ చేయండి</string>
+
+
+
+
+    <string name="full_name">పూర్తి పేరు</string>
+    <string name="phone_number">ఫోన్ నంబర్</string>
+    <string name="email">ఈమెయిల్</string>
+    <string name="address">చిరునామా</string>
+    <string name="upi_id">యుపిఐ ఐడి</string>
+    <string name="edit_profile">ప్రొఫైల్ సవరించండి</string>
+    <string name="save_profile">ప్రొఫైల్ సేవ్ చేయండి</string>
+
+    <string name="enter_crop_name">పంట పేరు నమోదు చేయండి (ఉదా: టమోటా)</string>
+    <string name="fetch_prices">మండీ ధరలు పొందండి</string>
+    <string name="loading">లోడ్ అవుతోంది...</string>
+    <string name="no_results">డేటా కనబడలేదు!</string>
+
+    <string name="login">లాగిన్</string>
+    <string name="signup">సైన్ అప్</string>
+    <string name="password">పాస్వర్డ్</string>
+
+    <string name="save">సేవ్</string>
+    <string name="update_profile">ప్రొఫైల్ అప్డేట్ చేయి</string>
+    <string name="logout">లాగ్అవుట్</string>
+    <string name="add_to_cart">కార్టులో వేసు</string>
+    <string name="proceed_to_pay">చెల్లింపు చేయండి</string>
+
+    <string name="product_name">ఉత్పత్తి పేరు</string>
+    <string name="category">వర్గం</string>
+    <string name="price">ధర</string>
+    <string name="quantity">పరిమాణం(quintal)</string>
+    <string name="upload_image">చిత్రాన్ని అప్‌లోడ్ చేయండి</string>
+    <string name="submit">సబ్మిట్</string>
+    <string name="crop_catalog">పంటల క్యాటలాగ్</string>
+    <string name="wheat">గోధుమలు</string>
+    <string name="paddy">వరి</string>
+    <string name="pomegranate">దానిమ్మ</string>
+    <string name="tomato">టమోటా</string>
+    <string name="banana">అరటి</string>
+    <string name="corn">మొక్కజొన్న</string>
+    <string name="cotton">పత్తి</string>
+    <string name="grapes">ద్రాక్ష</string>
+    <string name="groundnut">వేరుశెనగ</string>
+    <string name="sugarcane">చెరకు</string>
+    <string name="onion">ఉల్లిపాయ</string>
+    <string name="carrot">గ్యాజర్</string>
+    <string name="add_product_catalog">క్యాటలాగ్ నుండి ఉత్పత్తి జోడించండి</string>
+    <string name="selected_crop">ఎంచుకున్న పంట: -</string>
+    <string name="add_other_crops">ఇతర పంటలు జోడించండి</string>
+
+
+    <string name="total_amount">మొత్తం మొత్తం</string>
+    <string name="empty_cart">మీ కార్ట్ ఖాళీగా ఉంది</string>
+
+    <string name="search">శోధించండి</string>
+    <string name="no_products_found">ఉత్పత్తులు కనబడలేదు</string>
+
+    <string name="farmer">రైతు</string>
+    <string name="buyer">కొనుగోలుదారు</string>
+    <string name="upload_farmer_id_proof">రైతు గుర్తింపు రుజువు అప్లోడ్ చేయండి</string>
+    <string name="no_file_selected">ఏ ఫైల్ ఎంపిక చేయలేదు</string>
+
+    <string name="search_crops_hint">పంటలను శోధించండి (ఉదా: టమోటా)</string>
+    <string name="no_crops_found">పంటలు కనబడలేదు!</string>
+
+
+    <string name="account_settings">ఖాతా సెట్టింగ్స్</string>
+    <string name="apply_language">భాషను వర్తింపజేయండి</string>
+    <string name="change_language">భాష మార్చండి</string>
+    <string name="help_support">సహాయం మరియు మద్దతు</string>
+    <string name="about_app">యాప్ గురించి</string>
+    <string name="select_language">భాషను ఎంచుకోండి</string>
+    <string name="dark_mode">డార్క్ మోడ్</string>
+
+
+</resources>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">किसान खरीदार ऐप</string>
+
+    <string name="add_product">नया उत्पाद जोड़ें</string>
+    <string name="my_products">मेरे उत्पाद</string>
+    <string name="orders_received">प्राप्त ऑर्डर</string>
+    <string name="earnings">कमाई</string>
+    <string name="profile">प्रोफ़ाइल</string>
+    <string name="settings">सेटिंग्स</string>
+    <string name="search_products">उत्पाद खोजें</string>
+    <string name="my_cart">मेरी कार्ट</string>
+    <string name="my_orders">मेरे ऑर्डर</string>
+    <string name="live_mandi_price">लाइव मंडी कीमतें</string>
+    <string name="nearby_buyers">क़रीब के खरीदार</string>
+    <string name="nearby_farmers">क़रीब के किसान</string>
+    <string name="welcome_buyer">स्वागत है खरीदार 👋</string>
+    <string name="find_order_crops">ताज़ी फ़सलें आसानी से खोजें और ऑर्डर करें</string>
+
+
+
+    <string name="full_name">पूरा नाम</string>
+    <string name="phone_number">फ़ोन नंबर</string>
+    <string name="email">ईमेल</string>
+    <string name="address">पता</string>
+    <string name="upi_id">यूपीआई आईडी</string>
+    <string name="edit_profile">प्रोफ़ाइल संपादित करें</string>
+    <string name="save_profile">प्रोफ़ाइल सहेजें</string>
+
+    <string name="enter_crop_name">फसल का नाम दर्ज करें (जैसे: टमाटर)</string>
+    <string name="fetch_prices">मंडी कीमतें प्राप्त करें</string>
+    <string name="loading">लोड हो रहा है...</string>
+    <string name="no_results">डेटा नहीं मिला!</string>
+
+    <string name="login">लॉगिन</string>
+    <string name="signup">साइन अप</string>
+    <string name="password">पासवर्ड</string>
+
+    <string name="save">सेव</string>
+    <string name="update_profile">प्रोफ़ाइल अपडेट करें</string>
+    <string name="logout">लॉगआउट</string>
+    <string name="add_to_cart">कार्ट में जोड़ें</string>
+    <string name="proceed_to_pay">भुगतान के लिए आगे बढ़ें</string>
+
+    <string name="product_name">उत्पाद का नाम</string>
+    <string name="category">श्रेणी</string>
+    <string name="price">कीमत</string>
+    <string name="quantity">मात्रा(quintal)</string>
+    <string name="upload_image">छवि अपलोड करें</string>
+    <string name="submit">सबमिट</string>
+    <string name="crop_catalog">फसल कैटलॉग</string>
+    <string name="wheat">गेहूँ</string>
+    <string name="paddy">धान</string>
+    <string name="pomegranate">अनार</string>
+    <string name="tomato">टमाटर</string>
+    <string name="banana">केला</string>
+    <string name="corn">मक्का</string>
+    <string name="cotton">कपास</string>
+    <string name="grapes">अंगूर</string>
+    <string name="groundnut">मूंगफली</string>
+    <string name="sugarcane">गन्ना</string>
+    <string name="onion">प्याज़</string>
+    <string name="carrot">गाजर</string>
+    <string name="add_product_catalog">कैटलॉग से उत्पाद जोड़ें</string>
+    <string name="selected_crop">चयनित फसल: -</string>
+    <string name="add_other_crops">अन्य फसलें जोड़ें</string>
+
+
+    <string name="total_amount">कुल राशि</string>
+    <string name="empty_cart">आपका कार्ट खाली है</string>
+
+    <string name="search">खोजें</string>
+    <string name="no_products_found">कोई उत्पाद नहीं मिला</string>
+
+    <string name="farmer">किसान</string>
+    <string name="buyer">खरीदार</string>
+    <string name="upload_farmer_id_proof">किसान पहचान प्रमाण अपलोड करें</string>
+    <string name="no_file_selected">कोई फ़ाइल चयनित नहीं</string>
+
+    <string name="search_crops_hint">फसलें खोजें (जैसे: टमाटर)</string>
+    <string name="no_crops_found">कोई फसल नहीं मिली!</string>
+
+    <string name="account_settings">खाता सेटिंग्स</string>
+    <string name="apply_language">भाषा लागू करें</string>
+    <string name="change_language">भाषा बदलें</string>
+    <string name="help_support">सहायता और समर्थन</string>
+    <string name="about_app">ऐप के बारे में</string>
+    <string name="select_language">भाषा चुनें</string>
+    <string name="dark_mode">डार्क मोड</string>
+
+
+
+
+</resources>

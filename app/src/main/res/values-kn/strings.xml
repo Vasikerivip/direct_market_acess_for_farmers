@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ರೈತ ಖರೀದಿದಾರರ ಆಪ್</string>
+
+    <string name="add_product">ಹೊಸ ಉತ್ಪನ್ನ ಸೇರಿಸಿ</string>
+    <string name="my_products">ನನ್ನ ಉತ್ಪನ್ನಗಳು</string>
+    <string name="orders_received">ಸ್ವೀಕರಿಸಿದ ಆರ್ಡರ್‌ಗಳು</string>
+    <string name="earnings">ಆದಾಯ</string>
+    <string name="profile">ಪ್ರೊಫೈಲ್</string>
+    <string name="settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="search_products">ಉತ್ಪನ್ನಗಳನ್ನು ಹುಡುಕಿ</string>
+    <string name="my_cart">ನನ್ನ ಕಾರ್ಟ್</string>
+    <string name="my_orders">ನನ್ನ ಆರ್ಡರ್‌ಗಳು</string>
+    <string name="live_mandi_price">ಲೈವ್ ಮಂಡಿ ಬೆಲೆ</string>
+    <string name="nearby_buyers">ಸಮೀಪದ ಖರೀದಿದಾರರು</string>
+    <string name="nearby_farmers">ಸಮೀಪದ ರೈತರು</string>
+    <string name="welcome_buyer">ಸ್ವಾಗತ ಖರೀದಿದಾರರೆ 👋</string>
+    <string name="find_order_crops">ಹೊಸ ಬೆಳೆಗಳನ್ನು ಸುಲಭವಾಗಿ ಹುಡುಕಿ ಆರ್ಡರ್ ಮಾಡಿ</string>
+
+
+
+    <string name="full_name">ಪೂರ್ಣ ಹೆಸರು</string>
+    <string name="phone_number">ಫೋನ್ ಸಂಖ್ಯೆ</string>
+    <string name="email">ಇಮೇಲ್</string>
+    <string name="address">ವಿಳಾಸ</string>
+    <string name="upi_id">ಯುಪಿಐ ಐಡಿ</string>
+    <string name="edit_profile">ಪ್ರೊಫೈಲ್ ಸಂಪಾದಿಸಿ</string>
+    <string name="save_profile">ಪ್ರೊಫೈಲ್ ಉಳಿಸಿ</string>
+
+    <string name="enter_crop_name">ಬೆಳೆ ಹೆಸರು ನಮೂದಿಸಿ (ಉದಾ: ಟೊಮೆಟೊ)</string>
+    <string name="fetch_prices">ಮಂಡಿ ಬೆಲೆ ತರಿಸಿ</string>
+    <string name="loading">ಲೋಡ್ ಆಗುತ್ತಿದೆ…</string>
+    <string name="no_results">ಡೇಟಾ ಕಂಡುಬಂದಿಲ್ಲ!</string>
+
+    <string name="login">ಲಾಗಿನ್</string>
+    <string name="signup">ಸೈನ್ ಅಪ್</string>
+    <string name="password">ಪಾಸ್ವರ್ಡ್</string>
+
+
+    <string name="save">ಸೇವ್</string>
+    <string name="update_profile">ಪ್ರೊಫೈಲ್ ನವೀಕರಿಸಿ</string>
+    <string name="logout">ಲಾಗ್ ಔಟ್</string>
+    <string name="add_to_cart">ಕಾರ್ಟ್‌ಗೆ ಸೇರಿಸಿ</string>
+    <string name="proceed_to_pay">ಪಾವತಿಗೆ ಮುಂದುವರೆಯಿರಿ</string>
+
+    <string name="product_name">ಉತ್ಪನ್ನದ ಹೆಸರು</string>
+    <string name="category">ವರ್ಗ</string>
+    <string name="price">ಬೆಲೆ</string>
+    <string name="quantity">ಪ್ರಮಾಣ(quintal)</string>
+    <string name="upload_image">ಚಿತ್ರವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ</string>
+    <string name="submit">ಸಲ್ಲಿಸು</string>
+    <string name="crop_catalog">ಬೆಳೆ ಕ್ಯಾಟಲಾಗ್</string>
+    <string name="wheat">ಗೋದಿ</string>
+    <string name="paddy">ಅಕ್ಕಿ</string>
+    <string name="pomegranate">ದಾಳಿಂಬೆ</string>
+    <string name="tomato">ಟೊಮೇಟೊ</string>
+    <string name="banana">ಬಾಳೆಹಣ್ಣು</string>
+    <string name="corn">ಜೋಳ</string>
+    <string name="cotton">ಹತ್ತಿ</string>
+    <string name="grapes">ದ್ರಾಕ್ಷಿ</string>
+    <string name="groundnut">ಕಡಲೆಕಾಯಿ</string>
+    <string name="sugarcane">ಕಬ್ಬು</string>
+    <string name="onion">ಈರುಳ್ಳಿ</string>
+    <string name="carrot">ಕ್ಯಾರೆಟ್</string>
+    <string name="add_product_catalog">ಕ್ಯಾಟಲಾಗ್‌ನಿಂದ ಉತ್ಪನ್ನ ಸೇರಿಸಿ</string>
+    <string name="selected_crop">ಆಯ್ಕೆ ಮಾಡಿದ ಬೆಳೆ: -</string>
+    <string name="add_other_crops">ಇತರೆ ಬೆಳೆಗಳನ್ನು ಸೇರಿಸಿ</string>
+
+
+    <string name="total_amount">ಒಟ್ಟು ಮೊತ್ತ</string>
+    <string name="empty_cart">ನಿಮ್ಮ ಕಾರ್ಟ್ ಖಾಲಿಯಾಗಿದೆ</string>
+
+    <string name="search">ಹುಡುಕಿ</string>
+    <string name="no_products_found">ಉತ್ಪನ್ನಗಳು ಕಂಡುಬಂದಿಲ್ಲ</string>
+
+    <string name="farmer">ಕೃಷಿಕ</string>
+    <string name="buyer">ಖರೀದಿದಾರ</string>
+    <string name="upload_farmer_id_proof">ಕೃಷಿಕರ ಗುರುತು ದಾಖಲೆ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ</string>
+    <string name="no_file_selected">ಯಾವುದೇ ಕಡತ ಆಯ್ಕೆ ಮಾಡಿಲ್ಲ</string>
+
+    <string name="search_crops_hint">ಬೆಳೆಗಳನ್ನು ಹುಡುಕಿ (ಉದಾ: ಟೊಮೇಟೊ)</string>
+    <string name="no_crops_found">ಯಾವುದೇ ಬೆಳೆಗಳು ಕಂಡುಬಂದಿಲ್ಲ!</string>
+
+    <string name="account_settings">ಖಾತೆ ಸಂಯೋಜನೆ</string>
+    <string name="apply_language">ಭಾಷೆಯನ್ನು ಅನ್ವಯಿಸಿ</string>
+    <string name="change_language">ಭಾಷೆಯನ್ನು ಬದಲಾಯಿಸಿ</string>
+    <string name="help_support">ಸಹಾಯ ಮತ್ತು ಬೆಂಬಲ</string>
+    <string name="about_app">ಅಪ್ ಬಗ್ಗೆ</string>
+    <string name="select_language">ಭಾಷೆ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="dark_mode">ಡಾರ್ಕ್ ಮೋಡ್</string>
+
+
+</resources>

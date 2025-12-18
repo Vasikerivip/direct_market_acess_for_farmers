@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">விவசாயி வாங்குபவர் பயன்பாடு</string>
+
+    <string name="add_product">புதிய பொருள் சேர்க்க</string>
+    <string name="my_products">என் பொருட்கள்</string>
+    <string name="orders_received">பெறப்பட்ட ஆர்டர்கள்</string>
+    <string name="earnings">வருமானம்</string>
+    <string name="profile">சுயவிவரம்</string>
+    <string name="settings">அமைப்புகள்</string>
+    <string name="search_products">பொருட்களை தேடுக</string>
+    <string name="my_cart">என் கார்ட்</string>
+    <string name="my_orders">என் ஆர்டர்கள்</string>
+    <string name="live_mandi_price">நேரடி மண்டி விலைகள்</string>
+    <string name="nearby_buyers">அருகிலுள்ள வாங்குபவர்கள்</string>
+    <string name="nearby_farmers">அருகிலுள்ள விவசாயிகள்</string>
+    <string name="welcome_buyer">நல்வரவு வாங்குபவரே 👋</string>
+    <string name="find_order_crops">புதிய பயிர்களை எளிதாக தேடி ஆர்டர் செய்யுங்கள்</string>
+
+
+
+    <string name="full_name">முழு பெயர்</string>
+    <string name="phone_number">தொலைபேசி எண்</string>
+    <string name="email">மின்னஞ்சல்</string>
+    <string name="address">முகவரி</string>
+    <string name="upi_id">யூபிஐ ஐடி</string>
+    <string name="edit_profile">சுயவிவரத்தைத் திருத்தவும்</string>
+    <string name="save_profile">சுயவிவரத்தைச் சேமிக்கவும்</string>
+
+    <string name="enter_crop_name">பயிர் பெயரை உள்ளிடுக (எ.கா: தக்காளி)</string>
+    <string name="fetch_prices">விலை பெறுக</string>
+    <string name="loading">ஏற்றப்படுகிறது…</string>
+    <string name="no_results">தரவு இல்லை!</string>
+
+
+    <string name="login">உள் நுழை</string>
+    <string name="signup">பதிவு</string>
+    <string name="password">கடவுச்சொல்</string>
+
+    <string name="save">சேமிக்க</string>
+    <string name="update_profile">சுயவிவரத்தை புதுப்பிக்க</string>
+    <string name="logout">வெளியேறு</string>
+    <string name="add_to_cart">கார்டில் சேர்க்க</string>
+    <string name="proceed_to_pay">கட்டணம் செலுத்த</string>
+
+    <string name="product_name">பொருளின் பெயர்</string>
+    <string name="category">வகை</string>
+    <string name="price">விலை</string>
+    <string name="quantity">அளவு(quintal)</string>
+    <string name="upload_image">படத்தைப் பதிவேற்று</string>
+    <string name="submit">சமர்ப்பிக்க</string>
+    <string name="crop_catalog">பயிர் பட்டியல்</string>
+    <string name="wheat">கோதுமை</string>
+    <string name="paddy">நெல்</string>
+    <string name="pomegranate">மாதுளை</string>
+    <string name="tomato">தக்காளி</string>
+    <string name="banana">வாழைப்பழம்</string>
+    <string name="corn">சோளம்</string>
+    <string name="cotton">பருத்தி</string>
+    <string name="grapes">திராட்சை</string>
+    <string name="groundnut">வேர்க்கடலை</string>
+    <string name="sugarcane">கரும்பு</string>
+    <string name="onion">வெங்காயம்</string>
+    <string name="carrot">கேரட்</string>
+    <string name="add_product_catalog">பட்டியலில் இருந்து பொருள் சேர்க்க</string>
+    <string name="selected_crop">தேர்ந்தெடுத்த பயிர்: -</string>
+    <string name="add_other_crops">மற்ற பயிர்களைச் சேர்க்க</string>
+
+
+    <string name="total_amount">மொத்த தொகை</string>
+    <string name="empty_cart">உங்கள் கார்ட் காலியாக உள்ளது</string>
+
+    <string name="search">தேடு</string>
+    <string name="no_products_found">பொருட்கள் கிடைக்கவில்லை</string>
+
+    <string name="farmer">விவசாயி</string>
+    <string name="buyer">கொள்முதல் செய்பவர்</string>
+    <string name="upload_farmer_id_proof">விவசாயி அடையாள ஆவணத்தை பதிவேற்றவும்</string>
+    <string name="no_file_selected">கோப்பு எதுவும் தேர்ந்தெடுக்கப்படவில்லை</string>
+
+    <string name="search_crops_hint">பயிர்களைத் தேடவும் (எ.கா: தக்காளி)</string>
+    <string name="no_crops_found">பயிர்கள் கிடைக்கவில்லை!</string>
+
+    <string name="account_settings">கணக்கு அமைப்புகள்</string>
+    <string name="apply_language">மொழியை பயன்படுத்தவும்</string>
+    <string name="change_language">மொழியை மாற்றவும்</string>
+    <string name="help_support">உதவி மற்றும் ஆதரவு</string>
+    <string name="about_app">ஆப்பைப் பற்றி</string>
+    <string name="select_language">மொழியைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="dark_mode">டார்க் மோด์</string>
+
+</resources>
+

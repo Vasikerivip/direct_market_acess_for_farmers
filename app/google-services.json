@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "647101490447",
+    "project_id": "market-access-for-farmer-4b881",
+    "storage_bucket": "market-access-for-farmer-4b881.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:647101490447:android:a15fb2d2eae79e83130a7a",
+        "android_client_info": {
+          "package_name": "com.example.capstone_project_2025"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsU0yEWvqzW1VEGubDZpB8X0HxYzRziHI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
